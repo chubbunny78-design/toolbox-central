@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Invoice Generator — Print or Save as PDF | ToolBox Central</title>
+<meta name="description" content="Create a professional invoice in your browser: line items, tax, discount and totals, then print or save as PDF. Your client and payment details never leave your device.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/invoice-generator">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Free Invoice Generator — no account, no upload">
+<meta property="og:description" content="Fill in the form and print a clean, professional invoice. Everything stays on your device.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/invoice-generator">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Invoice Generator",
+      "url": "https://toolboxcentral.com/tools/invoice-generator",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Create a professional invoice with line items, tax and totals, then print or save it as a PDF in the browser.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "Invoice Generator", "item": "https://toolboxcentral.com/tools/invoice-generator" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>Invoice Generator</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">Business</span>
+      <h1>Professional invoice generator</h1>
+      <p class="lede">Fill in the form on the left and watch a finished invoice build itself on the right. Print it, or choose “Save as PDF” in your browser's print dialog. No account and no upload.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Editable PDF via print</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Draft saved on this device</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Nothing sent anywhere</li>
+      </ul>
+    </div>
+
+    <div class="invoice-layout">
+      <form class="panel no-print" id="invoice-form" autocomplete="off">
+        <h2 class="panel-title">Invoice details</h2>
+
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="biz-name">Your business or name</label>
+            <input class="input" id="biz-name" type="text" placeholder="Rivera Design Studio">
+          </div>
+          <div class="field">
+            <label class="label" for="biz-email">Your email</label>
+            <input class="input" id="biz-email" type="email" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="biz-address">Your address <span class="opt">(optional)</span></label>
+          <textarea class="textarea" id="biz-address" rows="2" placeholder="12 Market Street&#10;Bristol BS1 1AA"></textarea>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="client-name">Client name</label>
+            <input class="input" id="client-name" type="text" placeholder="Northwind Ltd">
+          </div>
+          <div class="field">
+            <label class="label" for="client-email">Client email <span class="opt">(optional)</span></label>
+            <input class="input" id="client-email" type="email" placeholder="accounts@northwind.example">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="client-address">Client address <span class="opt">(optional)</span></label>
+          <textarea class="textarea" id="client-address" rows="2" placeholder="Unit 4, Kingsway Business Park&#10;Leeds LS1 4AB"></textarea>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="inv-number">Invoice number</label>
+            <input class="input" id="inv-number" type="text" placeholder="INV-2026-001">
+          </div>
+          <div class="field">
+            <label class="label" for="currency">Currency</label>
+            <select class="select" id="currency">
+              <option value="USD">USD — $</option>
+              <option value="EUR">EUR — €</option>
+              <option value="GBP">GBP — £</option>
+              <option value="INR">INR — ₹</option>
+              <option value="CAD">CAD — $</option>
+              <option value="AUD">AUD — $</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="inv-date">Issue date</label>
+            <input class="input" id="inv-date" type="date">
+          </div>
+          <div class="field">
+            <label class="label" for="due-date">Due date</label>
+            <input class="input" id="due-date" type="date">
+          </div>
+        </div>
+
+        <h3 style="font-size:.95rem;margin:22px 0 10px">Line items</h3>
+        <div id="items"></div>
+        <div class="btn-row" style="margin-top:10px">
+          <button class="btn btn-sm" id="add-item" type="button">+ Add line item</button>
+        </div>
+
+        <div class="grid-2 mt-2">
+          <div class="field">
+            <label class="label" for="discount">Discount (%)</label>
+            <input class="input" id="discount" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label class="label" for="tax">Tax / VAT (%)</label>
+            <input class="input" id="tax" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="notes">Notes and payment instructions</label>
+          <textarea class="textarea" id="notes" rows="3" placeholder="Payment due within 14 days.&#10;Bank transfer: sort code 00-00-00, account 12345678."></textarea>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" id="print-btn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8"/><path d="M6 17H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-2"/></svg>
+            Print / Save as PDF
+          </button>
+          <button class="btn btn-danger" id="reset-btn" type="button">Start new invoice</button>
+        </div>
+        <p class="hint" id="draft-status">Blank invoice. Your draft is saved in this browser only, never on a server.</p>
+      </form>
+
+      <div>
+        <div class="btn-row no-print" style="margin:0 0 10px;justify-content:flex-end">
+          <span class="hint" style="margin:0">Preview · updates as you type</span>
+        </div>
+
+        <div class="invoice-sheet" id="invoice-sheet">
+          <div class="inv-top">
+            <div class="inv-brand">
+              <span id="p-biz-name">Your business</span>
+              <small id="p-biz-contact">you@example.com</small>
+            </div>
+            <div class="inv-title">
+              <h2>Invoice</h2>
+              <p id="p-inv-number">INV-001</p>
+            </div>
+          </div>
+
+          <div class="inv-parties">
+            <div>
+              <h4>From</h4>
+              <p id="p-from">Your address</p>
+            </div>
+            <div>
+              <h4>Bill to</h4>
+              <p id="p-to">Client name</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:28px;margin-bottom:16px;font-size:.78rem;color:#64708a">
+            <div><span>Issued</span><br><strong id="p-issue-date" style="color:#1a2333">—</strong></div>
+            <div><span>Due</span><br><strong id="p-due-date" style="color:#1a2333">—</strong></div>
+          </div>
+
+          <table class="inv-table">
+            <thead>
+              <tr>
+                <th>Description</th>
+                <th class="num" style="width:52px">Qty</th>
+                <th class="num" style="width:88px">Rate</th>
+                <th class="num" style="width:92px">Amount</th>
+              </tr>
+            </thead>
+            <tbody id="p-items"></tbody>
+          </table>
+
+          <div class="inv-totals">
+            <div class="row"><span>Subtotal</span><span id="p-subtotal">$0.00</span></div>
+            <div class="row" id="p-discount-row" hidden><span>Discount (<span id="p-discount-pct">0</span>%)</span><span id="p-discount">−$0.00</span></div>
+            <div class="row" id="p-tax-row"><span>Tax (<span id="p-tax-pct">0</span>%)</span><span id="p-tax">$0.00</span></div>
+            <div class="row grand"><span>Total</span><span id="p-total">$0.00</span></div>
+          </div>
+
+          <div class="inv-foot" id="p-notes" hidden></div>
+        </div>
+        <p class="hint no-print">In the print dialog choose <strong>Save as PDF</strong> (Chrome, Edge, Android) or <strong>PDF → Save as PDF</strong> (Safari, iOS) to keep a file. Turn off headers and footers in the print options for a cleaner page.</p>
+      </div>
+    </div>
+
+    <section class="prose-section">
+      <h2>How to make an invoice</h2>
+      <ol class="steps">
+        <li>Add your business details, the client and the invoice number. Dates default to today and 14 days from today.</li>
+        <li>List what you are charging for — description, quantity and rate. Totals, discount and tax calculate automatically.</li>
+        <li>Press <strong>Print / Save as PDF</strong> and choose your PDF printer, or send the printed page directly.</li>
+      </ol>
+
+      <h2 style="margin-top:30px">What belongs on an invoice</h2>
+      <div class="prose">
+        <p>A useful invoice answers four questions without the client having to reply: who is billing, who is being billed, what exactly was supplied, and how to pay. This generator covers the first three directly and gives you a notes field for the fourth.</p>
+        <p>In many countries a valid invoice also needs a tax registration number for VAT or sales tax, and specific wording for reverse-charge or exempt supplies. Those rules depend on where you operate — add what your jurisdiction requires in the notes or under your business name. This tool does not provide tax advice.</p>
+        <p>Number invoices sequentially and keep a copy of each. The draft in this browser is a convenience, not a record: download the PDF and store it with your accounts.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Is the PDF a real file?</summary>
+          <div><p>Yes. The print dialog's “Save as PDF” produces a standard PDF containing the invoice exactly as previewed. It is generated by your browser, and the text in it stays selectable and searchable.</p></div>
+        </details>
+        <details>
+          <summary>Where is my invoice data stored?</summary>
+          <div><p>In this browser's local storage, on your device, so a refresh does not wipe a half-finished invoice. It is never transmitted. “Start new invoice” clears it, and clearing site data in your browser removes it too.</p></div>
+        </details>
+        <details>
+          <summary>Can I change the design or add a logo?</summary>
+          <div><p>The layout is deliberately plain and professional so it prints well in black and white and reads clearly on a phone. A logo upload is not included; a distinctive business name in the header is usually enough.</p></div>
+        </details>
+        <details>
+          <summary>How is the total calculated?</summary>
+          <div><p>Each line is quantity × rate. Those are summed into a subtotal, the discount percentage is applied to the subtotal, and tax is applied to the discounted amount. That order is the common convention; if your accountant expects tax before discount, enter the discount as a negative line instead.</p></div>
+        </details>
+        <details>
+          <summary>Does it support multiple currencies?</summary>
+          <div><p>You can choose the currency symbol and formatting, but there is no exchange-rate conversion. An invoice should be in the currency you agreed with the client.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/percentage-calculator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Percentage calculator</a>
+        <a class="related-link" href="/tools/pdf-merger.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Merge PDFs</a>
+        <a class="related-link" href="/tools/loan-calculator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Loan calculator</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/invoice-generator.js"></script>
+</body>
+</html>

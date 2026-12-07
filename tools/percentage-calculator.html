@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Calculator — Four Ways, With Formulas | ToolBox Central</title>
+<meta name="description" content="Work out a percentage of a number, what percent one number is of another, percentage increase or decrease, and add or subtract a percentage. Formulas shown.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/percentage-calculator">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Percentage Calculator — four everyday calculations">
+<meta property="og:description" content="Percent of a number, percent change, and add or subtract a percentage — with the formula shown.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/percentage-calculator">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Percentage Calculator",
+      "url": "https://toolboxcentral.com/tools/percentage-calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Calculate a percentage of a number, percent change, and percentage addition or subtraction.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "Percentage Calculator", "item": "https://toolboxcentral.com/tools/percentage-calculator" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>Percentage Calculator</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">Numbers</span>
+      <h1>Percentage calculator, four ways</h1>
+      <p class="lede">Discounts, tips, markups, grade changes, tax — most percentage questions are one of four shapes. Pick the one that matches yours; the formula is shown with the answer so you can check it.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Instant results</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Formula shown</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Works offline</li>
+      </ul>
+    </div>
+
+    <div class="grid-2" style="align-items:start">
+      <section class="panel" aria-labelledby="calc1">
+        <h2 class="panel-title" id="calc1">What is X% of Y?</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="p1-x">Percentage (%)</label>
+            <input class="input" id="p1-x" type="number" value="20" step="any" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label class="label" for="p1-y">Of this value</label>
+            <input class="input" id="p1-y" type="number" value="150" step="any" inputmode="decimal">
+          </div>
+        </div>
+        <div class="big-result">
+          <span class="val" id="p1-out">30</span>
+          <span class="formula" id="p1-formula">20 ÷ 100 × 150 = 30</span>
+        </div>
+        <p class="hint">The everyday one: a discount, a tip, a tax line, a share of a total.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="calc2">
+        <h2 class="panel-title" id="calc2">X is what percent of Y?</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="p2-x">This value</label>
+            <input class="input" id="p2-x" type="number" value="45" step="any" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label class="label" for="p2-y">Out of</label>
+            <input class="input" id="p2-y" type="number" value="60" step="any" inputmode="decimal">
+          </div>
+        </div>
+        <div class="big-result">
+          <span class="val" id="p2-out">75%</span>
+          <span class="formula" id="p2-formula">45 ÷ 60 × 100 = 75%</span>
+        </div>
+        <p class="hint">Test scores, completion rates, what fraction of a budget one item eats.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="calc3">
+        <h2 class="panel-title" id="calc3">Percentage change from A to B</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="p3-a">Starting value</label>
+            <input class="input" id="p3-a" type="number" value="80" step="any" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label class="label" for="p3-b">New value</label>
+            <input class="input" id="p3-b" type="number" value="100" step="any" inputmode="decimal">
+          </div>
+        </div>
+        <div class="big-result">
+          <span class="val" id="p3-out">+25%</span>
+          <span class="val-unit" id="p3-dir">increase</span>
+          <span class="formula" id="p3-formula">(100 − 80) ÷ 80 × 100 = 25%</span>
+        </div>
+        <p class="hint">Price rises, growth between two months, a salary change.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="calc4">
+        <h2 class="panel-title" id="calc4">Add or subtract a percentage</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="p4-y">Starting value</label>
+            <input class="input" id="p4-y" type="number" value="200" step="any" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label class="label" for="p4-x">Percentage (%)</label>
+            <input class="input" id="p4-x" type="number" value="15" step="any" inputmode="decimal">
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="p4-op">Operation</label>
+          <select class="select" id="p4-op">
+            <option value="add">Add the percentage (markup, VAT added)</option>
+            <option value="sub">Subtract the percentage (discount, VAT removed)</option>
+          </select>
+        </div>
+        <div class="big-result">
+          <span class="val" id="p4-out">230</span>
+          <span class="formula" id="p4-formula">200 + (15 ÷ 100 × 200) = 230</span>
+        </div>
+        <p class="hint">Adding 15% then subtracting 15% does not return the original number — that is expected.</p>
+      </section>
+    </div>
+
+    <section class="prose-section">
+      <h2>The three formulas behind every answer</h2>
+      <div class="prose">
+        <p>Percent means “per hundred”, so 20% is the same as 0.20. From that one idea, the rest follows:</p>
+        <ul>
+          <li><strong>Part = percent ÷ 100 × whole.</strong> 20% of 150 is 0.20 × 150 = 30.</li>
+          <li><strong>Percent = part ÷ whole × 100.</strong> 45 out of 60 is 0.75 × 100 = 75%.</li>
+          <li><strong>Change = (new − old) ÷ old × 100.</strong> From 80 to 100 is 20 ÷ 80 × 100 = 25%.</li>
+        </ul>
+        <p>A rise from 100 to 120 is a 20% increase, but a fall from 120 back to 100 is only a 16.7% decrease, because the starting point changed. That asymmetry catches people out with discounts, VAT and investment losses.</p>
+
+        <h2>Removing a percentage vs finding the original</h2>
+        <p>To take 20% off, multiply by 0.8 rather than subtracting 20% of the original and then guessing. To reverse a percentage change — “the price after 20% VAT is 120, what was the price before?” — divide by 1.20 instead of subtracting 20%. Dividing by 1.2 gives 100; subtracting 20% of 120 gives 96, which is wrong.</p>
+        <p>If you need that specific back-calculation, use the “subtract a percentage” tool with the pre-tax figure you already know, or ask: <em>what is 120 ÷ 1.20?</em> — the answer is the original amount.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Why is a 50% rise followed by a 50% fall not back to zero?</summary>
+          <div><p>Because the second percentage applies to the new, larger number. 100 → 150 is +50%; 150 → 75 is −50%. You end at 75, not 100.</p></div>
+        </details>
+        <details>
+          <summary>Can I calculate a tip?</summary>
+          <div><p>Yes — use “what is X% of Y” with the bill as Y and the tip percentage as X. For an 18% tip on a $64 bill: 0.18 × 64 = $11.52.</p></div>
+        </details>
+        <details>
+          <summary>How do I work out a discount price?</summary>
+          <div><p>Use “subtract a percentage” with the original price and the discount. A $200 jacket at 15% off is 200 − 30 = $170.</p></div>
+        </details>
+        <details>
+          <summary>Do the fields accept decimals and negative numbers?</summary>
+          <div><p>Yes. Negative percentages work for the add/subtract tool, and the change calculator reports a negative result as a decrease.</p></div>
+        </details>
+        <details>
+          <summary>Is anything sent to a server?</summary>
+          <div><p>No. The arithmetic runs in your browser. There are no network requests and no history of what you entered.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/loan-calculator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Loan payment calculator</a>
+        <a class="related-link" href="/tools/invoice-generator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Invoice generator</a>
+        <a class="related-link" href="/tools/word-counter.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Word counter</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/percentage-calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resize Images Free — Exact Pixels or Percentage | ToolBox Central</title>
+<meta name="description" content="Resize a photo to exact width and height or by percentage, with the aspect ratio locked. Runs in your browser with no upload, no sign-up and no watermark.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/image-resizer">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Free Image Resizer — exact pixels, no upload">
+<meta property="og:description" content="Change an image's dimensions with the aspect ratio locked or free, then download it instantly.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/image-resizer">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Image Resizer",
+      "url": "https://toolboxcentral.com/tools/image-resizer",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript and HTML canvas",
+      "description": "Resize an image to exact pixel dimensions or a percentage in the browser.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "Image Resizer", "item": "https://toolboxcentral.com/tools/image-resizer" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>Image Resizer</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">Images</span>
+      <h1>Resize an image to the exact size you need</h1>
+      <p class="lede">Set a width and height, or scale by percentage, with the aspect ratio locked by default. Handy for profile photos, listing images, email attachments and print dimensions.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No upload</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Aspect lock optional</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> JPG, PNG or WebP out</li>
+      </ul>
+    </div>
+
+    <section class="panel" aria-labelledby="tool-heading">
+      <h2 class="panel-title" id="tool-heading">Resize image</h2>
+
+      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Add an image">
+        <div class="dz-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-5h5"/><path d="m8 11 4 4 4-4 3 3"/></svg>
+        </div>
+        <p class="dz-title">Drop an image here, or tap to browse</p>
+        <p class="dz-sub">JPG, PNG or WebP · processed on this device</p>
+        <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/*">
+      </div>
+
+      <div id="editor" hidden>
+        <div class="two-col mt-2" style="gap:20px">
+          <div>
+            <div style="padding:10px;border:1px solid var(--line);border-radius:12px;background:#fbfcff">
+              <img id="preview" class="preview-img" alt="Preview of the selected image">
+            </div>
+            <p class="hint" id="original-info"></p>
+          </div>
+
+          <div>
+            <div class="grid-2">
+              <div class="field">
+                <label class="label" for="width">Width (px)</label>
+                <input class="input" id="width" type="number" min="1" max="12000" step="1" inputmode="numeric">
+              </div>
+              <div class="field">
+                <label class="label" for="height">Height (px)</label>
+                <input class="input" id="height" type="number" min="1" max="12000" step="1" inputmode="numeric">
+              </div>
+            </div>
+
+            <label class="check"><input type="checkbox" id="lock" checked><span>Keep aspect ratio</span></label>
+
+            <div class="field mt-2">
+              <span class="label">Quick presets</span>
+              <div class="filter-chips">
+                <button class="chip" type="button" data-scale="0.75">75%</button>
+                <button class="chip" type="button" data-scale="0.5">50%</button>
+                <button class="chip" type="button" data-scale="0.25">25%</button>
+                <button class="chip" type="button" data-width="1080">1080 px wide</button>
+                <button class="chip" type="button" data-width="1920">1920 px wide</button>
+                <button class="chip" type="button" data-reset="1">Reset</button>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label class="label" for="format">Output format</label>
+                <select class="select" id="format">
+                  <option value="image/jpeg">JPEG</option>
+                  <option value="image/webp">WebP</option>
+                  <option value="image/png">PNG</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="label" for="quality">Quality</label>
+                <div class="range-row">
+                  <input class="range" id="quality" type="range" min="40" max="100" step="5" value="90">
+                  <output id="quality-out" for="quality">90%</output>
+                </div>
+              </div>
+            </div>
+
+            <div class="error-box" id="error-box" hidden></div>
+
+            <div class="btn-row">
+              <button class="btn btn-primary" id="resize-btn" type="button">Resize and download</button>
+            </div>
+            <p class="hint" id="resize-hint">The resized file downloads immediately. Your original stays untouched.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>How the resizer works</h2>
+      <div class="prose">
+        <p>Your image is decoded by the browser, drawn to a canvas at the new dimensions with high-quality smoothing, and encoded as a fresh file at the format and quality you choose. Nothing leaves your device and the original file is never altered.</p>
+        <p>With <strong>Keep aspect ratio</strong> on, editing the width updates the height automatically so the image never stretches. Turn it off when a form demands an exact box and you accept the crop-free stretch, or when you are correcting a non-square scan.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Common sizes</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Use</th><th class="num">Pixels</th><th>Format tip</th></tr></thead>
+          <tbody>
+            <tr><td>Social profile photo</td><td class="num">800 × 800</td><td>JPEG, quality 85</td></tr>
+            <tr><td>Blog or article image</td><td class="num">1600 × 900</td><td>WebP, quality 80</td></tr>
+            <tr><td>Email attachment</td><td class="num">1920 px wide</td><td>JPEG, quality 75</td></tr>
+            <tr><td>Product listing</td><td class="num">2000 × 2000</td><td>JPEG, quality 85</td></tr>
+            <tr><td>A4 print at 300 dpi</td><td class="num">2480 × 3508</td><td>PNG or high-quality JPEG</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Sizes are guidance, not requirements — always check the destination site's own limits.</p>
+
+      <h2 style="margin-top:30px">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Will resizing up make a small image sharper?</summary>
+          <div><p>No. Enlarging adds pixels that did not exist; it cannot recover detail. Resize upwards only when a form demands a minimum dimension, and expect softness.</p></div>
+        </details>
+        <details>
+          <summary>Can I resize several images at once?</summary>
+          <div><p>The resizer handles one image at a time so you can check the exact dimensions. For batches, the <a href="/tools/image-compressor.html">image compressor</a> accepts multiple files and applies the same maximum dimension to each.</p></div>
+        </details>
+        <details>
+          <summary>Why does my transparent PNG look black?</summary>
+          <div><p>JPEG has no transparency, so transparent areas are filled with white in this tool. Choose PNG or WebP to keep transparency.</p></div>
+        </details>
+        <details>
+          <summary>Does resizing remove the photo's metadata?</summary>
+          <div><p>Yes. Re-encoding through canvas drops EXIF data including GPS location. Rotation is applied to the pixels first, so the image still appears the right way up.</p></div>
+        </details>
+        <details>
+          <summary>What is the largest size I can output?</summary>
+          <div><p>The fields allow up to 12000 px per side, but the real limit is device memory. On a phone, up to roughly 4000 px is safe; larger canvases can fail silently in some browsers.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/image-compressor.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Compress images</a>
+        <a class="related-link" href="/tools/qr-code-generator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Generate a QR code</a>
+        <a class="related-link" href="/tools/pdf-splitter.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Split a PDF</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/image-resizer.js"></script>
+</body>
+</html>

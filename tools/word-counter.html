@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word &amp; Character Counter — Live Counts | ToolBox Central</title>
+<meta name="description" content="Count words, characters, sentences and paragraphs as you type, with reading time and keyword density. Everything stays in your browser — paste text, no upload.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/word-counter">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Word and Character Counter — live and private">
+<meta property="og:description" content="Live word, character, sentence, paragraph, reading-time and keyword counts.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/word-counter">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Word and Character Counter",
+      "url": "https://toolboxcentral.com/tools/word-counter",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Count words, characters, sentences and paragraphs live, with reading time and keyword density.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "Word Counter", "item": "https://toolboxcentral.com/tools/word-counter" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>Word Counter</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">Text</span>
+      <h1>Word and character counter</h1>
+      <p class="lede">Paste an essay, a caption, a job application or a tweet. Counts update as you type, along with reading time and the words you use most. Your text stays in this tab.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Live counts</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Nothing uploaded</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Works offline</li>
+      </ul>
+    </div>
+
+    <section class="panel" aria-labelledby="tool-heading">
+      <h2 class="panel-title" id="tool-heading">Your text</h2>
+
+      <div class="field">
+        <label class="label visually-hidden" for="text">Text to analyse</label>
+        <textarea class="textarea" id="text" rows="10" placeholder="Start typing or paste your text here…" spellcheck="false"></textarea>
+      </div>
+
+      <div class="btn-row" style="margin-top:0">
+        <button class="btn" id="copy-text" type="button">Copy text</button>
+        <button class="btn" id="paste-btn" type="button">Paste from clipboard</button>
+        <button class="btn btn-danger" id="clear-btn" type="button">Clear</button>
+      </div>
+
+      <dl class="metric-grid mt-3" aria-live="polite">
+        <div class="metric accent"><dt>Words</dt><dd id="stat-words">0</dd></div>
+        <div class="metric"><dt>Characters</dt><dd id="stat-chars">0</dd></div>
+        <div class="metric"><dt>Characters (no spaces)</dt><dd id="stat-chars-nospace">0</dd></div>
+        <div class="metric"><dt>Sentences</dt><dd id="stat-sentences">0</dd></div>
+        <div class="metric"><dt>Paragraphs</dt><dd id="stat-paragraphs">0</dd></div>
+        <div class="metric"><dt>Lines</dt><dd id="stat-lines">0</dd></div>
+        <div class="metric"><dt>Reading time</dt><dd id="stat-reading">0<small>min</small></dd></div>
+        <div class="metric"><dt>Speaking time</dt><dd id="stat-speaking">0<small>min</small></dd></div>
+      </dl>
+
+      <div id="keywords-wrap" style="margin-top:24px" hidden>
+        <h3 style="font-size:.95rem">Most used words</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Word</th><th class="num">Count</th><th class="num">Share</th></tr></thead>
+            <tbody id="keywords-body"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Common filler words (the, and, of…) are ignored. Share is out of total words.</p>
+      </div>
+
+      <p class="hint">Counts treat any run of non-space characters as a word. Reading time assumes 200 words per minute; speaking time assumes 130.</p>
+    </section>
+
+    <section class="prose-section">
+      <h2>How the counts are calculated</h2>
+      <div class="prose">
+        <p><strong>Words</strong> are runs of non-whitespace characters, so hyphenated compounds count as one word and numbers count as words. <strong>Characters</strong> includes every letter, digit, space and punctuation mark; the “no spaces” figure removes spaces, tabs and line breaks, which is the number essay and form limits usually mean.</p>
+        <p><strong>Sentences</strong> are detected by terminal punctuation (<code>.</code>, <code>!</code>, <code>?</code>), with common abbreviations like “Mr.” or “e.g.” filtered out where possible. It is a good estimate rather than a grammatical parse. <strong>Paragraphs</strong> are separated by blank lines, and lines follow the actual line breaks in the text.</p>
+        <p>Reading and speaking times are estimates for silent reading and steady speech. They scale linearly with the word count.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Typical limits worth checking</h2>
+      <div class="prose">
+        <ul>
+          <li><strong>University essays:</strong> commonly 1,500–5,000 words, with a 10% margin either way — always check the brief.</li>
+          <li><strong>Meta descriptions:</strong> around 155 characters before search engines truncate them.</li>
+          <li><strong>Page titles:</strong> around 60 characters keeps them readable in search results.</li>
+          <li><strong>Social captions:</strong> platform-specific, and often counted in characters rather than words.</li>
+          <li><strong>Cover letters:</strong> 250–400 words is a practical target for one page.</li>
+        </ul>
+        <p>These are widely used conventions, not rules set by this site — the destination always has the final say.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Is my text uploaded anywhere?</summary>
+          <div><p>No. Counting runs in your browser as you type. There is no save button, no server and no history — refreshing the page clears the text.</p></div>
+        </details>
+        <details>
+          <summary>Does it count characters the way Twitter or SMS does?</summary>
+          <div><p>It gives you the raw character count, which is what most limits use. Some platforms count certain emoji as two characters or link every URL to a fixed length, so their on-screen counter may differ slightly.</p></div>
+        </details>
+        <details>
+          <summary>Why does the word count differ from my word processor?</summary>
+          <div><p>Word processors usually count symbols and some punctuation-only strings differently, and they may treat numbers or hyphenated words separately. Differences of a few words on a long document are normal.</p></div>
+        </details>
+        <details>
+          <summary>Can I use it for another language?</summary>
+          <div><p>It works for space-separated languages. Chinese, Japanese and Thai do not separate words with spaces, so the word count will undercount while the character count remains accurate.</p></div>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <div><p>Yes, once the page has loaded. Nothing in the counter needs a network connection.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/percentage-calculator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Percentage calculator</a>
+        <a class="related-link" href="/tools/password-generator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Password generator</a>
+        <a class="related-link" href="/tools/invoice-generator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Invoice generator</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/word-counter.js"></script>
+</body>
+</html>

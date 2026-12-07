@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split PDF Free — Extract Pages or Download a ZIP | ToolBox Central</title>
+<meta name="description" content="Split a PDF into separate files or extract only the pages you need. Choose a range, split every N pages, or one file per page. Runs in your browser, no upload.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/pdf-splitter">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Free PDF Splitter — extract pages locally">
+<meta property="og:description" content="Extract page ranges or split into separate PDFs and download them as a ZIP.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/pdf-splitter">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "PDF Splitter",
+      "url": "https://toolboxcentral.com/tools/pdf-splitter",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Split a PDF into multiple documents or extract selected pages, entirely in the browser.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "PDF Splitter", "item": "https://toolboxcentral.com/tools/pdf-splitter" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>PDF Splitter</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">PDF</span>
+      <h1>Split a PDF or pull out the pages you need</h1>
+      <p class="lede">Keep a single page range, break a document into equal chunks, or make one file per page. Everything happens in your browser, and multiple results download as one ZIP.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No upload</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> ZIP download</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No page limit imposed</li>
+      </ul>
+    </div>
+
+    <section class="panel" aria-labelledby="tool-heading">
+      <h2 class="panel-title" id="tool-heading">Split a PDF</h2>
+
+      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Add a PDF file">
+        <div class="dz-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9z"/><path d="M13 3v6h6"/><path d="M9.5 14h5"/><path d="M9.5 17h3"/></svg>
+        </div>
+        <p class="dz-title">Drop one PDF here, or tap to browse</p>
+        <p class="dz-sub">Processed on this device · nothing uploaded</p>
+        <input type="file" id="pdf-input" accept="application/pdf,.pdf">
+      </div>
+
+      <div class="file-list" id="file-slot"></div>
+
+      <fieldset class="fieldset" id="options" hidden>
+        <legend>How should it be split?</legend>
+        <div class="segmented" role="radiogroup" aria-label="Split mode">
+          <label><input type="radio" name="split-mode" value="extract" checked><span>Extract pages</span></label>
+          <label><input type="radio" name="split-mode" value="chunks"><span>Every N pages</span></label>
+          <label><input type="radio" name="split-mode" value="each"><span>One file per page</span></label>
+        </div>
+
+        <div class="field mt-2" id="range-field">
+          <label class="label" for="range-input">Pages to keep</label>
+          <input class="input" id="range-input" type="text" inputmode="numeric" value="1-" placeholder="1-3, 5, 8-12">
+          <p class="hint">Page numbers start at 1. Separate ranges with commas. “1-” means from page 1 to the last page.</p>
+        </div>
+
+        <div class="field mt-2" id="chunk-field" hidden>
+          <label class="label" for="chunk-input">Pages per file</label>
+          <input class="input" id="chunk-input" type="number" min="1" step="1" value="1" style="max-width:140px">
+          <p class="hint">A 10-page PDF split every 3 pages gives 3 + 3 + 3 + 1 pages across four files.</p>
+        </div>
+      </fieldset>
+
+      <div class="error-box" id="error-box" hidden></div>
+
+      <div class="btn-row">
+        <button class="btn btn-primary" id="split-btn" type="button" disabled>Split PDF</button>
+        <button class="btn" id="reset-btn" type="button">Choose another file</button>
+      </div>
+
+      <div id="split-result" hidden>
+        <div class="result" style="margin-top:16px">
+          <h4 id="result-title">Ready</h4>
+          <p id="result-text"></p>
+          <div class="btn-row" style="margin-top:0">
+            <button class="btn btn-sm" type="button" id="zip-btn">Download all as ZIP</button>
+          </div>
+        </div>
+        <ul class="file-list" id="output-list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>How to split a PDF</h2>
+      <ol class="steps">
+        <li>Choose the PDF you want to cut up. The page count appears as soon as it is read.</li>
+        <li>Pick a mode: extract specific pages, split every N pages, or create one file per page.</li>
+        <li>Press <strong>Split PDF</strong>, then download the files individually or grab them all in one ZIP.</li>
+      </ol>
+
+      <h2 style="margin-top:30px">Which mode should I use?</h2>
+      <div class="prose">
+        <p><strong>Extract pages</strong> is for keeping a slice of a document — a signed page, an appendix, or a chapter. Enter something like <code>2-4, 9</code> and you get a single new PDF containing those pages in that order.</p>
+        <p><strong>Every N pages</strong> is the practical way to break a long scan into chunks that will fit an email limit or an upload form that caps pages.</p>
+        <p><strong>One file per page</strong> is useful for turning a combined scan into individual documents — invoices, receipts or forms that each need their own file.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Privacy and quality</h2>
+      <div class="prose">
+        <p>Your PDF is opened by your browser and never leaves the device. There is no upload endpoint and no server-side copy, and the ZIP is assembled in memory by your own browser rather than on a server.</p>
+        <p>Pages are copied without re-encoding, so extracted pages keep the original text and image quality. The original file on your device is never modified.</p>
+      </div>
+
+      <h2 style="margin-top:30px">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What does the page range syntax accept?</summary>
+          <div><p>Single pages (<code>5</code>), closed ranges (<code>2-8</code>), open ranges (<code>12-</code> for page 12 to the end), and comma-separated combinations (<code>1-3, 7, 10-12</code>). Invalid or out-of-range pages produce a clear error rather than a partial file.</p></div>
+        </details>
+        <details>
+          <summary>Are the split files smaller than the original?</summary>
+          <div><p>Usually yes, roughly in proportion to the pages kept, because only the selected pages and their resources are written. A very large shared image or font used by every page may still appear in each output file.</p></div>
+        </details>
+        <details>
+          <summary>Can I split a password-protected PDF?</summary>
+          <div><p>No. Encrypted PDFs cannot be opened by the tool. Remove the password in your PDF reader first, then split the unlocked copy.</p></div>
+        </details>
+        <details>
+          <summary>How many files can the ZIP hold?</summary>
+          <div><p>As many as the PDF has pages, though very large documents are limited by your device's memory. Splitting a 500-page PDF into single pages on a phone is likely to fail; use “Every N pages” instead.</p></div>
+        </details>
+        <details>
+          <summary>Is the ZIP needed?</summary>
+          <div><p>No. Every output file is listed with its own download button. The ZIP simply saves you from clicking a dozen times.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/pdf-merger.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Merge PDFs</a>
+        <a class="related-link" href="/tools/image-resizer.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Resize an image</a>
+        <a class="related-link" href="/tools/word-counter.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Count words</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/vendor/pdf-lib.min.js"></script>
+<script src="/assets/vendor/fflate.min.js"></script>
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/pdf-splitter.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About ToolBox Central — Independent, Privacy-First Browser Tools</title>
+<meta name="description" content="ToolBox Central is an independent digital tools business building free, privacy-first browser utilities. Learn how the tools work, what we refuse to do, and how the site is funded.">
+<link rel="canonical" href="https://toolboxcentral.com/about">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="About ToolBox Central">
+<meta property="og:description" content="An independent digital tools business building free, privacy-first browser utilities.">
+<meta property="og:url" content="https://toolboxcentral.com/about">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html" aria-current="page">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:22px">
+      <a href="/index.html">Home</a><span class="sep">/</span><span>About</span>
+    </nav>
+
+    <div class="prose-page">
+      <h1>About ToolBox Central</h1>
+      <p class="meta">An independent digital tools business · Updated 6 December 2026</p>
+
+      <div class="prose">
+        <p>ToolBox Central is a small, independent project with one goal: give people a set of everyday file and number tools that work immediately, on the device they are holding, without an account or an upload.</p>
+
+        <p>The site started from a simple frustration. Need to merge two PDFs and the first five results each want an email address, a subscription, or a 40-second wait while a confidential document uploads to a server in another country. None of that is necessary. Modern browsers can merge a PDF, resize a photo and generate a QR code without sending a single byte anywhere.</p>
+
+        <h2>How the tools actually work</h2>
+        <p>Every tool is a static web page. There is no application server and no database. When you open a PDF, the file is read by JavaScript running in your browser tab, edited in memory, and offered back to you as a download. Images are redrawn on an HTML canvas and re-encoded by your own browser. Calculators run locally with plain arithmetic. The invoice generator prints to the browser's own PDF export.</p>
+
+        <p>The only things stored on your device are:</p>
+        <ul>
+          <li>an invoice draft in local storage, so a half-finished invoice survives a refresh, and</li>
+          <li>your browser's normal cache of the page files themselves.</li>
+        </ul>
+        <p>Both stay on your device. You can clear the invoice draft from the invoice page at any time, and it is deleted when you clear site data in your browser.</p>
+
+        <h2>What this site deliberately does not do</h2>
+        <ul>
+          <li><strong>No file uploads.</strong> There is no endpoint to receive them, which is why the privacy page can make that promise without an asterisk.</li>
+          <li><strong>No accounts.</strong> No login, no email capture, no “verify your email to download”.</li>
+          <li><strong>No invented social proof.</strong> No fake review scores, no stock-photo testimonials, no “trusted by 2 million users” badge. If there is nothing true to say, the site says nothing.</li>
+          <li><strong>No dark-pattern pricing.</strong> Tools are free. The planned Premium upgrade is a single price, not an auto-renewing subscription, and it is clearly marked as not yet available.</li>
+          <li><strong>No third-party trackers.</strong> No advertising networks, no session recording, no analytics SDKs.</li>
+        </ul>
+
+        <h2>How it is funded</h2>
+        <p>Hosting is static, which keeps operating costs close to zero, and the planned Premium upgrade is intended to fund ongoing work. Until Premium opens, there is no revenue and no advertising. That is a deliberate trade: a tool site that does not sell your attention or your files is easier to trust.</p>
+
+        <h2>Built with open-source software</h2>
+        <p>The PDF engine is <a href="https://pdf-lib.js.org/" rel="noopener">pdf-lib</a> (MIT), ZIP packaging uses <a href="https://github.com/101arrowz/fflate" rel="noopener">fflate</a> (MIT), and QR encoding uses <a href="https://github.com/kazuhikoarase/qrcode-generator" rel="noopener">qrcode-generator</a> (MIT). All three are bundled with the site rather than loaded from a third-party CDN, so the pages work offline once visited and no other company sees your visits. Interface code and design are original to ToolBox Central.</p>
+
+        <h2>Independent, and staying that way</h2>
+        <p>ToolBox Central is an independent digital tools business. It is not affiliated with, endorsed by or sponsored by any other company, brand or marketplace, and it does not display third-party logos or sell third-party products.</p>
+
+        <div class="callout">
+          <p><strong>Found a bug or need a tool that does not exist yet?</strong> <a href="/contact.html">Send a note</a>. Specific reports — the browser, the file type, what happened — are the ones that get fixed fastest.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+</body>
+</html>

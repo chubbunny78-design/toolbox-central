@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Payment Calculator with Amortization | ToolBox Central</title>
+<meta name="description" content="Work out a monthly loan payment, total interest and a full amortization schedule. Add extra monthly payments and see the interest saved. No sign-up, runs locally.">
+<link rel="canonical" href="https://toolboxcentral.com/tools/loan-calculator">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolBox Central">
+<meta property="og:title" content="Loan Payment Calculator — with amortization">
+<meta property="og:description" content="Monthly payment, total interest, payoff date and a month-by-month schedule.">
+<meta property="og:url" content="https://toolboxcentral.com/tools/loan-calculator">
+<meta property="og:image" content="https://toolboxcentral.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Loan Payment Calculator",
+      "url": "https://toolboxcentral.com/tools/loan-calculator",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Calculate monthly loan payments, total interest and an amortization schedule, including extra payments.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolboxcentral.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://toolboxcentral.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "Loan Calculator", "item": "https://toolboxcentral.com/tools/loan-calculator" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html" aria-label="ToolBox Central — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+      </span>
+      <span class="brand-name">ToolBox <em>Central</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <div class="nav-panel" id="nav-panel">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/tools.html" aria-current="page">All tools</a>
+        <a href="/premium.html">Premium</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" role="search" action="/tools.html" method="get">
+        <input type="search" name="q" placeholder="Search 10 tools" aria-label="Search tools">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/index.html">Home</a><span class="sep">/</span><a href="/tools.html">Tools</a><span class="sep">/</span><span>Loan Calculator</span>
+    </nav>
+
+    <div class="page-head">
+      <span class="eyebrow">Numbers</span>
+      <h1>Loan payment calculator</h1>
+      <p class="lede">Enter an amount, a rate and a term to see the monthly payment, the total interest and a month-by-month schedule. Add an extra monthly payment to see how much interest it removes.</p>
+      <ul class="trust-row">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Full schedule</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Extra payments supported</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No data leaves your device</li>
+      </ul>
+    </div>
+
+    <section class="panel" aria-labelledby="tool-heading">
+      <h2 class="panel-title" id="tool-heading">Loan details</h2>
+
+      <div class="grid-3">
+        <div class="field">
+          <label class="label" for="amount">Loan amount</label>
+          <input class="input" id="amount" type="number" min="1" step="any" value="25000" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label class="label" for="rate">Annual interest rate (%)</label>
+          <input class="input" id="rate" type="number" min="0" step="0.01" value="7.5" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label class="label" for="term">Term</label>
+          <div class="input-group">
+            <input class="input" id="term" type="number" min="0.5" step="0.5" value="5" inputmode="decimal">
+            <select class="select" id="term-unit" style="max-width:120px" aria-label="Term unit">
+              <option value="years" selected>years</option>
+              <option value="months">months</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="label" for="extra">Extra monthly payment <span class="opt">(optional)</span></label>
+          <input class="input" id="extra" type="number" min="0" step="any" value="0" inputmode="decimal">
+          <p class="hint">An additional amount paid every month on top of the required payment.</p>
+        </div>
+        <div class="field">
+          <label class="label" for="currency">Currency</label>
+          <select class="select" id="currency">
+            <option value="USD" selected>USD — US dollar ($)</option>
+            <option value="EUR">EUR — Euro (€)</option>
+            <option value="GBP">GBP — Pound sterling (£)</option>
+            <option value="INR">INR — Indian rupee (₹)</option>
+            <option value="CAD">CAD — Canadian dollar ($)</option>
+            <option value="AUD">AUD — Australian dollar ($)</option>
+            <option value="JPY">JPY — Japanese yen (¥)</option>
+            <option value="BRL">BRL — Brazilian real (R$)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="error-box" id="error-box" hidden></div>
+
+      <div id="results">
+        <div class="big-result" style="margin-top:6px">
+          <span class="val" id="monthly-payment">—</span>
+          <span class="val-unit">per month</span>
+          <span class="formula" id="payment-formula"></span>
+        </div>
+
+        <dl class="metric-grid mt-2">
+          <div class="metric"><dt>Total interest</dt><dd id="total-interest">—</dd></div>
+          <div class="metric"><dt>Total paid</dt><dd id="total-paid">—</dd></div>
+          <div class="metric"><dt>Payments</dt><dd id="payment-count">—</dd></div>
+          <div class="metric"><dt>Debt-free by</dt><dd id="payoff-date" style="font-size:1rem">—</dd></div>
+        </dl>
+
+        <p class="hint" id="extra-note"></p>
+
+        <h3 style="font-size:1rem;margin-top:24px">Amortization schedule</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th class="num">No.</th><th>Month</th><th class="num">Payment</th><th class="num">Interest</th><th class="num">Principal</th><th class="num">Balance</th></tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-sm" id="toggle-schedule" type="button">Show full schedule</button>
+          <button class="btn btn-sm" id="copy-summary" type="button">Copy summary</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>How the monthly payment is calculated</h2>
+      <div class="prose">
+        <p>The standard amortizing loan formula is:</p>
+        <p><code>payment = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</code></p>
+        <p>where <strong>P</strong> is the amount borrowed, <strong>r</strong> is the monthly interest rate (annual rate ÷ 12 ÷ 100) and <strong>n</strong> is the number of monthly payments. The payment is fixed: early on, most of it is interest; later, most is principal. That shift is what the amortization table shows.</p>
+        <p>If the rate is 0%, the formula divides by zero, so the calculator falls back to amount ÷ number of months — a true zero-interest loan.</p>
+
+        <h2>Why extra payments help so much</h2>
+        <p>An extra payment goes straight to principal, so it reduces the balance that interest is charged on next month. That effect compounds across the life of the loan. Even a modest extra amount can remove months and a meaningful sum of interest — the figures update as you type in the extra payment field.</p>
+
+        <h2>What this calculator leaves out</h2>
+        <div class="callout">
+          <p>Results are an estimate for planning. They exclude origination and arrangement fees, insurance, taxes, late charges, rate changes on variable loans, and lender-specific rounding. A real lender's payment may differ by a few currency units. Always compare against the lender's own disclosure before signing.</p>
+        </div>
+
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is this a mortgage calculator?</summary>
+            <div><p>It works for any fixed-rate amortizing loan — mortgage, car loan, personal loan or business loan. Mortgages usually also involve escrow for taxes and insurance, which is not included here.</p></div>
+          </details>
+          <details>
+            <summary>Does it handle variable rates?</summary>
+            <div><p>No. It assumes the rate stays fixed for the whole term. For a variable-rate loan, run the calculation at each expected rate to see the range of payments.</p></div>
+          </details>
+          <details>
+            <summary>How is the payoff date worked out?</summary>
+            <div><p>It adds the number of remaining payments to this month's date. Because months have different lengths, treat it as an estimate within a few weeks.</p></div>
+          </details>
+          <details>
+            <summary>Is my financial information sent anywhere?</summary>
+            <div><p>No. All arithmetic is local, there is no account, and the numbers you type are not stored or transmitted. Refreshing the page clears them.</p></div>
+          </details>
+          <details>
+            <summary>Why is the total paid more than the amount borrowed?</summary>
+            <div><p>Because it includes interest. On a long loan at a typical rate, total interest can approach or exceed a third of the principal. The “total interest” figure shows exactly how much borrowing costs over the term.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2 style="font-size:1.1rem">Related tools</h2>
+      <div class="related-grid">
+        <a class="related-link" href="/tools/percentage-calculator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Percentage calculator</a>
+        <a class="related-link" href="/tools/invoice-generator.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Invoice generator</a>
+        <a class="related-link" href="/tools/word-counter.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Word counter</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5V7.2c0-.7.5-1.2 1.2-1.2h15.6c.7 0 1.2.5 1.2 1.2v2.3"/><path d="M4.5 9.5v8.3c0 .7.5 1.2 1.2 1.2h12.6c.7 0 1.2-.5 1.2-1.2V9.5"/><path d="M9 13.5h6"/><path d="M10.5 17h3"/></svg>
+        </span>
+        <span class="brand-name">ToolBox <em>Central</em></span>
+      </a>
+      <p>Free browser tools for PDFs, images, text and everyday business paperwork. Your files are processed on your own device.</p>
+      <p class="footer-note">An independent digital tools business.</p>
+    </div>
+    <div>
+      <h3>Popular tools</h3>
+      <ul>
+        <li><a href="/tools/pdf-merger.html">PDF Merger</a></li>
+        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
+        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
+        <li><a href="/tools/loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="/tools/invoice-generator.html">Invoice Generator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/tools.html">All tools</a></li>
+        <li><a href="/premium.html">Premium</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ToolBox Central. All rights reserved.</p>
+    <p>Not affiliated with, endorsed by or sponsored by any other company or brand.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/ui.js"></script>
+<script src="/assets/js/tools/loan-calculator.js"></script>
+</body>
+</html>
